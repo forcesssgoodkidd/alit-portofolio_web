@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | I Wayan Alit Arimbawa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">I Wayan Alit Arimbawa<span>.</span></a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">
+                ☰
+            </button>
+
+            <nav id="navMenu">
+                <a href="#home">Beranda</a>
+                <a href="#about">Tentang</a>
+                <a href="#skills">Keahlian</a>
+                <a href="#projects">Proyek</a>
+                <a href="#contact">Kontak</a>
+                <a href="login.html" class="login-btn">Login</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- BERANDA -->
+        <section id="home" class="hero">
+            <div class="container hero-content">
+
+                <div class="hero-text">
+                    <p class="subtitle">HALO, SELAMAT DATANG!</p>
+                    <h1>Halo, Saya <span>I Wayan Alit Arimbawa</span></h1>
+
+                    <h3>Mahasiswa Teknik Informatika</h3>
+
+                    <p>
+                        Selamat datang di website portofolio pribadi saya.
+                        Saya tertarik dengan teknologi informasi dan
+                        pengembangan website.
+                    </p>
+
+                    <a href="#about" class="primary-btn">Kenali Saya</a>
+                </div>
+
+                <div class="hero-image">
+                    <!-- GANTI FOTO DI FOLDER images -->
+                    <img src="images/foto-profil.jpeg"
+                         alt="Foto Profil I Wayan Alit Arimbawa"
+                         class="profile-photo">
+                </div>
+
+            </div>
+        </section>
+
+        <!-- TENTANG SAYA -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="subtitle">PERKENALAN</p>
+                    <h2>Tentang Saya</h2>
+                </div>
+
+                <div class="about-card">
+                    <p>
+                        Perkenalkan, nama saya <strong>I Wayan Alit Arimbawa</strong>.
+                        Saya merupakan mahasiswa Program Studi Teknik Informatika.
+                        Saya memiliki minat dalam bidang teknologi informasi,
+                        khususnya pengembangan website.
+                    </p>
+
+                    <p>
+                        Saya senang mempelajari hal-hal baru, mengembangkan
+                        kemampuan, dan mencoba berbagai teknologi untuk
+                        meningkatkan pengetahuan di bidang informatika.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- KEAHLIAN -->
+        <section id="skills" class="section section-light">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="subtitle">KEMAMPUAN SAYA</p>
+                    <h2>Keahlian</h2>
+                </div>
+
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <div class="skill-icon">Video Editing</div>
+            
+                        <p>Video editing berbasis perangkat mobile
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">Promt Maker</div>
+                        <p>Mengatur dan menyusun promt untuk perintah Ai</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">JS</div>
+                        <p>Beginer JavaScript software engineering</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROYEK -->
+        <section id="projects" class="section">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="subtitle">HASIL KARYA</p>
+                    <h2>Proyek Saya</h2>
+                </div>
+
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <span class="project-number">01</span>
+                        <h3>Website Portofolio</h3>
+                        <p>Website pribadi untuk menampilkan profil dan kemampuan.</p>
+                    </div>
+
+                    <div class="project-card">
+                        <span class="project-number">02</span>
+                        <h3>Halaman Login</h3>
+                        <p>Halaman login sederhana menggunakan HTML, CSS, dan JavaScript.</p>
+                    </div>
+
+                    <div class="project-card">
+                        <span class="project-number">03</span>
+                        <h3>Proyek Berikutnya</h3>
+                        <p>Tempat untuk menampilkan proyek yang akan saya kerjakan.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- KONTAK -->
+        <section id="contact" class="section section-light">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="subtitle">HUBUNGI SAYA</p>
+                    <h2>Kontak</h2>
+                </div>
+
+                <div class="contact-card">
+                    <p>Email: <strong>Forcesssgood@gmail.com</strong></p>
+                    <p>Instagram: <strong>alittt_ar</strong></p>
+                    <p>TikTok: <strong>Starfallknight</strong></p>
+                    <p>Lokasi: <strong>Palu, Selawesi Tengah, Indonesia</strong></p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; <span id="year"></span> I Wayan Alit Arimbawa. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
